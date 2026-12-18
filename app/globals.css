@@ -1,0 +1,86 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --deep-navy: #101C3A;
+  --midnight-blue: #172554;
+  --electric-blue: #367BFF;
+  --cyan: #22C7D8;
+  --turquoise: #22C7B8;
+  --emerald: #16A36A;
+  --warm-yellow: #F5C451;
+  --orange: #F28C45;
+  --coral-red: #F16C6C;
+  --thermal-purple: #8B5CF6;
+
+  --soft-background: #F5F7FC;
+  --pure-white: #FFFFFF;
+  --secondary-text: #64748B;
+  --border: #E2E8F0;
+}
+
+/* Custom Smooth Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(148, 163, 184, 0.3);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(148, 163, 184, 0.5);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background: rgba(30, 41, 59, 0.7);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background: rgba(51, 65, 85, 0.9);
+}
+
+/* Thermal Glow Utilities */
+.text-thermal-gradient {
+  background: linear-gradient(135deg, #22C7D8 0%, #367BFF 50%, #8B5CF6 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-thermal-heat {
+  background: linear-gradient(135deg, #F5C451 0%, #F28C45 50%, #F16C6C 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.text-thermal-savings {
+  background: linear-gradient(135deg, #16A36A 0%, #22C7B8 50%, #22C7D8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Glassmorphism Surface */
+.glass-panel {
+  background: rgba(17, 28, 50, 0.75);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+/* Print optimizations for Financial Reports */
+@media print {
+  aside, header, nav, button, .no-print {
+    display: none !important;
+  }
+  body {
+    background: #FFFFFF !important;
+    color: #000000 !important;
+  }
+}
